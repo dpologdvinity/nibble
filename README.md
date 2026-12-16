@@ -4,7 +4,7 @@
 [![nightly](https://img.shields.io/endpoint?url=https%3A%2F%2Fdpologdvinity.github.io%2Fnibble%2Fbadge.json)](https://dpologdvinity.github.io/nibble/)
 [![CodeQL](https://github.com/dpologdvinity/nibble/actions/workflows/codeql.yml/badge.svg?branch=master)](https://github.com/dpologdvinity/nibble/actions/workflows/codeql.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dpologdvinity/nibble/badge)](https://scorecard.dev/viewer/?uri=github.com/dpologdvinity/nibble)
-[![codecov](https://codecov.io/gh/dpologdvinity/nibble/branch/master/graph/badge.svg)](https://codecov.io/gh/dpologdvinity/nibble)
+[![codecov](https://codecov.io/gh/dpologdvinity/nibble/graph/badge.svg?token=JHKTRQI9DY)](https://codecov.io/gh/dpologdvinity/nibble)
 [![License: MIT](https://img.shields.io/github/license/dpologdvinity/nibble)](LICENSE)
 [![C++20](https://img.shields.io/badge/C%2B%2B-20-blue.svg)](https://en.cppreference.com/w/cpp/20)
 [![Platform: Linux x86-64 | arm64](https://img.shields.io/badge/platform-linux%20x86--64%20%7C%20arm64-lightgrey.svg)](#build)
